@@ -3,9 +3,4 @@ pandas
 joblib
 lightgbm
 scikit-learn
-numpystreamlit
-pandas
-joblib
-lightgbm
-scikit-learn
 numpy
